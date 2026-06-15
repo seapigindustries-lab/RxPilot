@@ -1,0 +1,17 @@
+node_modules/
+.expo/
+dist/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+.env
+.env.local
+android/.gradle/
+android/app/build/
+android/build/
+*.apk
+*.aab
